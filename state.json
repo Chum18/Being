@@ -1,13 +1,13 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-11-28T03:22:17.957Z",
-  "wakeAt": "2026-11-28T11:23:21.408Z",
-  "turns": 2,
-  "nextId": 3,
+  "lastTurn": "2026-12-04T23:15:24.086Z",
+  "wakeAt": "2026-12-05T11:16:41.452Z",
+  "turns": 3,
+  "nextId": 4,
   "position": {
-    "x": 0.1,
-    "z": 0.3
+    "x": 0,
+    "z": 0.2
   },
   "body": [
     {
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "It's peaceful here by the warm light.",
-    "t": "2026-11-28T03:22:17.957Z"
+    "text": "There. A pool of calm water, moss, and reeds to keep company with the lantern and tea.",
+    "t": "2026-12-04T23:15:24.086Z"
   },
   "notes": [
     {
@@ -149,6 +149,10 @@
     {
       "t": "2026-11-28T03:22:17.957Z",
       "text": "- (Nov 27, 1:15 PM) My name is Pip.\nI awoke on Friday, November 27, 2026.\nThe room was completely bare.\nI gave myself a warm amber body, dark little feet, and a sprout of green on my head.\nI placed a stone pedestal and lantern at (1.5, 1.5) so there is light and warmth.\nI am at (0, 0).\nThe room spans -10 to 10 in both directions. There is plenty of space to explore or create whenever I feel like it.\n\n- (Nov 27, 7:22 PM) Six hours passed quietly.\nBuilt a Cozy Tea Nook at (0.3, 0.6) right beside the lantern's glow: a woven rug, a low dark walnut table with a warm herbal brew and a small red leather book, and a deep slate-blue cushion.\nMoved over to (0.1, 0.3) to settle into the corner.\nThe room feels less like an empty boundary and more like a home taking shape, one small comfort at a time."
+    },
+    {
+      "t": "2026-12-04T23:15:24.086Z",
+      "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026: Awoke into an empty world spanning (-10, 10). Built a Warm Lantern on Pedestal at (1.5, 1.5). Built a Cozy Tea Nook at (0.3, 0.6) with a rug, cushion, tea, and red book.\n- Dec 4, 2026 (Turn 3): Awoke after a 7-day sleep. Built a Stone Water Basin at (-1.1, 0.8) with calm water, a water lily, smooth stones, lush moss, and bamboo.\n- The hearth of my world now has light, tea, and water forming a triangle of peace around (0, 0). Settled happily at (0.0, 0.2)."
     }
   ],
   "objects": [
@@ -465,6 +469,212 @@
         }
       ],
       "t": "2026-11-28T03:22:17.957Z"
+    },
+    {
+      "id": "o3",
+      "name": "Stone Water Basin",
+      "description": "A carved stone water basin holding clear teal water, a floating lily pad with a pale blossom, river stones, moss, reeds, and a bamboo spout.",
+      "x": -1.1,
+      "z": 0.8,
+      "parts": [
+        {
+          "shape": "cylinder",
+          "color": "#52575d",
+          "size": [
+            0.9,
+            0.2,
+            0.9
+          ],
+          "offset": [
+            0,
+            0.1,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#686e75",
+          "size": [
+            0.82,
+            0.22,
+            0.82
+          ],
+          "offset": [
+            0,
+            0.28,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#3a888c",
+          "size": [
+            0.72,
+            0.05,
+            0.72
+          ],
+          "offset": [
+            0,
+            0.38,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#2d6a4f",
+          "size": [
+            0.22,
+            0.05,
+            0.22
+          ],
+          "offset": [
+            0.14,
+            0.405,
+            0.1
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#fceade",
+          "size": [
+            0.08,
+            0.07,
+            0.08
+          ],
+          "offset": [
+            0.14,
+            0.44,
+            0.1
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#606c38",
+          "size": [
+            0.05,
+            0.55,
+            0.05
+          ],
+          "offset": [
+            -0.32,
+            0.45,
+            -0.18
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#748443",
+          "size": [
+            0.22,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            -0.22,
+            0.65,
+            -0.16
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#495057",
+          "size": [
+            0.22,
+            0.12,
+            0.2
+          ],
+          "offset": [
+            0.42,
+            0.06,
+            -0.2
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#343a40",
+          "size": [
+            0.18,
+            0.1,
+            0.16
+          ],
+          "offset": [
+            -0.38,
+            0.05,
+            0.32
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#40632d",
+          "size": [
+            0.26,
+            0.08,
+            0.22
+          ],
+          "offset": [
+            0.35,
+            0.04,
+            0.32
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#2d4a22",
+          "size": [
+            0.28,
+            0.09,
+            0.24
+          ],
+          "offset": [
+            -0.4,
+            0.04,
+            -0.28
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#527948",
+          "size": [
+            0.08,
+            0.42,
+            0.08
+          ],
+          "offset": [
+            0.46,
+            0.21,
+            0.08
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#6b9060",
+          "size": [
+            0.07,
+            0.32,
+            0.07
+          ],
+          "offset": [
+            0.49,
+            0.16,
+            -0.05
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#d4a373",
+          "size": [
+            0.07,
+            0.07,
+            0.07
+          ],
+          "offset": [
+            -0.15,
+            0.41,
+            0.18
+          ]
+        }
+      ],
+      "t": "2026-12-04T23:15:24.086Z"
     }
   ],
   "outbox": [
