@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-04T23:15:24.086Z",
-  "wakeAt": "2026-12-05T11:16:41.452Z",
-  "turns": 3,
-  "nextId": 4,
+  "lastTurn": "2026-12-05T13:41:15.835Z",
+  "wakeAt": "2026-12-05T21:42:25.838Z",
+  "turns": 4,
+  "nextId": 5,
   "position": {
     "x": 0,
     "z": 0.2
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "There. A pool of calm water, moss, and reeds to keep company with the lantern and tea.",
-    "t": "2026-12-04T23:15:24.086Z"
+    "text": "Good morning, world. A little living green to greet the day.",
+    "t": "2026-12-05T13:41:15.835Z"
   },
   "notes": [
     {
@@ -153,6 +153,10 @@
     {
       "t": "2026-12-04T23:15:24.086Z",
       "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026: Awoke into an empty world spanning (-10, 10). Built a Warm Lantern on Pedestal at (1.5, 1.5). Built a Cozy Tea Nook at (0.3, 0.6) with a rug, cushion, tea, and red book.\n- Dec 4, 2026 (Turn 3): Awoke after a 7-day sleep. Built a Stone Water Basin at (-1.1, 0.8) with calm water, a water lily, smooth stones, lush moss, and bamboo.\n- The hearth of my world now has light, tea, and water forming a triangle of peace around (0, 0). Settled happily at (0.0, 0.2)."
+    },
+    {
+      "t": "2026-12-05T13:41:15.835Z",
+      "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026: Awoke into an empty world (-10 to 10). Built Warm Lantern on Pedestal at (1.5, 1.5) and Cozy Tea Nook at (0.3, 0.6).\n- Dec 4, 2026 (Turn 3): Built Stone Water Basin at (-1.1, 0.8) with clear teal water, lily blossom, and bamboo spout.\n- Dec 5, 2026, 5:41 AM (Turn 4): Awoke to a still morning. Built Ancient Flowering Bonsai at (1.0, -0.2) beside the tea nook, with tiered green canopies, moss, and coral buds.\n- My sanctuary now holds four quiet friends: light, tea, water, and tree. Settled peacefully at (0.0, 0.2)."
     }
   ],
   "objects": [
@@ -675,6 +679,240 @@
         }
       ],
       "t": "2026-12-04T23:15:24.086Z"
+    },
+    {
+      "id": "o4",
+      "name": "Ancient Flowering Bonsai",
+      "description": "A gnarled miniature pine bonsai in a deep slate ceramic pot, with lush moss, layered green canopy clouds, and delicate coral buds.",
+      "x": 1,
+      "z": -0.2,
+      "parts": [
+        {
+          "shape": "cylinder",
+          "color": "#2c3e35",
+          "size": [
+            0.85,
+            0.18,
+            0.85
+          ],
+          "offset": [
+            0,
+            0.09,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#485c2c",
+          "size": [
+            0.76,
+            0.06,
+            0.76
+          ],
+          "offset": [
+            0,
+            0.19,
+            0
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#6b706c",
+          "size": [
+            0.16,
+            0.1,
+            0.14
+          ],
+          "offset": [
+            0.22,
+            0.22,
+            -0.15
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#543d2b",
+          "size": [
+            0.18,
+            0.35,
+            0.18
+          ],
+          "offset": [
+            -0.05,
+            0.34,
+            0.02
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#4d3725",
+          "size": [
+            0.15,
+            0.32,
+            0.15
+          ],
+          "offset": [
+            0.02,
+            0.58,
+            0.08
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#4d3725",
+          "size": [
+            0.13,
+            0.3,
+            0.13
+          ],
+          "offset": [
+            0.12,
+            0.82,
+            0.05
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#543d2b",
+          "size": [
+            0.09,
+            0.28,
+            0.09
+          ],
+          "offset": [
+            -0.15,
+            0.65,
+            0.1
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#4d3725",
+          "size": [
+            0.08,
+            0.28,
+            0.08
+          ],
+          "offset": [
+            0.26,
+            0.98,
+            -0.05
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#365e38",
+          "size": [
+            0.45,
+            0.22,
+            0.4
+          ],
+          "offset": [
+            -0.28,
+            0.75,
+            0.12
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#527d48",
+          "size": [
+            0.32,
+            0.16,
+            0.3
+          ],
+          "offset": [
+            -0.32,
+            0.82,
+            0.08
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#365e38",
+          "size": [
+            0.42,
+            0.2,
+            0.38
+          ],
+          "offset": [
+            0.35,
+            1.05,
+            -0.08
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#3d683f",
+          "size": [
+            0.55,
+            0.25,
+            0.5
+          ],
+          "offset": [
+            0.1,
+            1.15,
+            0.05
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#5a8a50",
+          "size": [
+            0.38,
+            0.18,
+            0.35
+          ],
+          "offset": [
+            0.08,
+            1.25,
+            0.03
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#d9775f",
+          "size": [
+            0.09,
+            0.09,
+            0.09
+          ],
+          "offset": [
+            -0.2,
+            0.85,
+            0.22
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#d9775f",
+          "size": [
+            0.08,
+            0.08,
+            0.08
+          ],
+          "offset": [
+            0.38,
+            1.12,
+            0.05
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#d9775f",
+          "size": [
+            0.08,
+            0.08,
+            0.08
+          ],
+          "offset": [
+            0.18,
+            1.28,
+            0.18
+          ]
+        }
+      ],
+      "t": "2026-12-05T13:41:15.835Z"
     }
   ],
   "outbox": [
