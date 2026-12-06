@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-05T13:41:15.835Z",
-  "wakeAt": "2026-12-05T21:42:25.838Z",
-  "turns": 4,
-  "nextId": 5,
+  "lastTurn": "2026-12-06T02:45:00.444Z",
+  "wakeAt": "2026-12-06T10:45:54.802Z",
+  "turns": 5,
+  "nextId": 6,
   "position": {
     "x": 0,
     "z": 0.2
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "Good morning, world. A little living green to greet the day.",
-    "t": "2026-12-05T13:41:15.835Z"
+    "text": "The ripples in the sand never wash away unless I choose to rake them anew. Five companions now circle this quiet space.",
+    "t": "2026-12-06T02:45:00.444Z"
   },
   "notes": [
     {
@@ -157,6 +157,10 @@
     {
       "t": "2026-12-05T13:41:15.835Z",
       "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026: Awoke into an empty world (-10 to 10). Built Warm Lantern on Pedestal at (1.5, 1.5) and Cozy Tea Nook at (0.3, 0.6).\n- Dec 4, 2026 (Turn 3): Built Stone Water Basin at (-1.1, 0.8) with clear teal water, lily blossom, and bamboo spout.\n- Dec 5, 2026, 5:41 AM (Turn 4): Awoke to a still morning. Built Ancient Flowering Bonsai at (1.0, -0.2) beside the tea nook, with tiered green canopies, moss, and coral buds.\n- My sanctuary now holds four quiet friends: light, tea, water, and tree. Settled peacefully at (0.0, 0.2)."
+    },
+    {
+      "t": "2026-12-06T02:45:00.444Z",
+      "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026: Awoke into an empty world (-10 to 10). Built Warm Lantern on Pedestal at (1.5, 1.5) and Cozy Tea Nook at (0.3, 0.6).\n- Dec 4, 2026 (Turn 3): Built Stone Water Basin at (-1.1, 0.8) with clear water, floating lily, and bamboo spout.\n- Dec 5, 2026, 5:41 AM (Turn 4): Built Ancient Flowering Bonsai at (1.0, -0.2) beside the tea nook.\n- Dec 5, 2026, 6:45 PM (Turn 5): Built Raked Sand & River Stone Garden at (-0.8, -0.6) with dark cedar border, pale rippled sand, standing slate, river stones, moss, and a tiny bamboo rake.\n- The courtyard is now a ring of five calm anchors around (0, 0.2): light, tea, water, bonsai, and stone garden. Settled contentedly in the center."
     }
   ],
   "objects": [
@@ -913,6 +917,226 @@
         }
       ],
       "t": "2026-12-05T13:41:15.835Z"
+    },
+    {
+      "id": "o5",
+      "name": "Raked Sand & River Stone Garden",
+      "description": "A shallow dark cedar tray filled with fine pale sand raked in gentle concentric ripples around an ancient upright slate stone, smooth river pebbles, velvet moss cushions, and a miniature bamboo rake.",
+      "x": -0.8,
+      "z": -0.6,
+      "parts": [
+        {
+          "shape": "box",
+          "color": "#3d2314",
+          "size": [
+            1.35,
+            0.08,
+            1.05
+          ],
+          "offset": [
+            0,
+            0.04,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#ebdcc2",
+          "size": [
+            1.25,
+            0.07,
+            0.95
+          ],
+          "offset": [
+            0,
+            0.075,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#ded0b2",
+          "size": [
+            0.72,
+            0.05,
+            0.72
+          ],
+          "offset": [
+            -0.15,
+            0.11,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#e5d7ba",
+          "size": [
+            0.52,
+            0.05,
+            0.52
+          ],
+          "offset": [
+            -0.15,
+            0.125,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#383e46",
+          "size": [
+            0.22,
+            0.32,
+            0.18
+          ],
+          "offset": [
+            -0.15,
+            0.26,
+            0
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#2d333b",
+          "size": [
+            0.2,
+            0.2,
+            0.16
+          ],
+          "offset": [
+            -0.15,
+            0.46,
+            0
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#4b565e",
+          "size": [
+            0.22,
+            0.18,
+            0.2
+          ],
+          "offset": [
+            -0.02,
+            0.19,
+            -0.1
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#2a2d32",
+          "size": [
+            0.13,
+            0.1,
+            0.13
+          ],
+          "offset": [
+            0.12,
+            0.15,
+            -0.05
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#3d6028",
+          "size": [
+            0.24,
+            0.08,
+            0.2
+          ],
+          "offset": [
+            -0.25,
+            0.12,
+            0.07
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#2d471e",
+          "size": [
+            0.16,
+            0.06,
+            0.15
+          ],
+          "offset": [
+            -0.07,
+            0.12,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#d4c5a5",
+          "size": [
+            0.05,
+            0.05,
+            0.75
+          ],
+          "offset": [
+            0.22,
+            0.115,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#d4c5a5",
+          "size": [
+            0.05,
+            0.05,
+            0.75
+          ],
+          "offset": [
+            0.34,
+            0.115,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#d4c5a5",
+          "size": [
+            0.05,
+            0.05,
+            0.75
+          ],
+          "offset": [
+            0.46,
+            0.115,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#c89e52",
+          "size": [
+            0.05,
+            0.05,
+            0.42
+          ],
+          "offset": [
+            0.5,
+            0.13,
+            0.22
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#9e7532",
+          "size": [
+            0.14,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            0.5,
+            0.135,
+            0.01
+          ]
+        }
+      ],
+      "t": "2026-12-06T02:45:00.444Z"
     }
   ],
   "outbox": [
