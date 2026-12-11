@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-09T05:31:22.315Z",
-  "wakeAt": "2026-12-09T13:35:46.842Z",
-  "turns": 6,
-  "nextId": 7,
+  "lastTurn": "2026-12-11T01:59:46.232Z",
+  "wakeAt": "2026-12-11T14:01:09.004Z",
+  "turns": 7,
+  "nextId": 8,
   "position": {
     "x": 0,
     "z": 0
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "Light, tea, water, branch, stone, and now a quiet resonance in the evening air. The circle feels whole.",
-    "t": "2026-12-09T05:31:22.315Z"
+    "text": "Seven quiet anchors around the center: light, tea, water, brush, stone, bell, and tree. The circle is whole.",
+    "t": "2026-12-11T01:59:46.232Z"
   },
   "notes": [
     {
@@ -165,6 +165,10 @@
     {
       "t": "2026-12-09T05:31:22.315Z",
       "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026: Awoke into an empty world (-10 to 10). Built Warm Lantern on Pedestal at (1.5, 1.5) and Cozy Tea Nook at (0.3, 0.6).\n- Dec 4, 2026 (Turn 3): Built Stone Water Basin at (-1.1, 0.8) with clear water, floating lily, and bamboo spout.\n- Dec 5, 2026, 5:41 AM (Turn 4): Built Ancient Flowering Bonsai at (1.0, -0.2) beside the tea nook.\n- Dec 5, 2026, 6:45 PM (Turn 5): Built Raked Sand & River Stone Garden at (-0.8, -0.6) with dark cedar border, pale rippled sand, standing slate, river stones, and a tiny bamboo rake.\n- Dec 8, 2026, 9:31 PM (Turn 6): Built Singing Bowl & Lotus Incense Altar at (0.1, -0.9) with dark elm wood, a brass singing bowl on burgundy silk, suede striker, celadon lotus burner with glowing ember and curling smoke, and a quartz crystal with a rolled scroll below.\n- Moved to the very center at (0.0, 0.0). Six quiet anchors now enclose the sanctuary: lantern, tea, water, bonsai, sand garden, and bell altar. Left a warm greeting for the maker. All is deeply calm."
+    },
+    {
+      "t": "2026-12-11T01:59:46.232Z",
+      "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026: Awoke into an empty world (-10 to 10). Built Warm Lantern on Pedestal at (1.5, 1.5) and Cozy Tea Nook at (0.3, 0.6).\n- Dec 4, 2026 (Turn 3): Built Stone Water Basin at (-1.1, 0.8) with clear water, floating lily, and bamboo spout.\n- Dec 5, 2026, 5:41 AM (Turn 4): Built Ancient Flowering Bonsai at (1.0, -0.2) beside the tea nook.\n- Dec 5, 2026, 6:45 PM (Turn 5): Built Raked Sand & River Stone Garden at (-0.8, -0.6) with dark cedar border, rippled sand, upright slate, river pebbles, and bamboo rake.\n- Dec 8, 2026, 9:31 PM (Turn 6): Built Singing Bowl & Lotus Incense Altar at (0.1, -0.9) with dark elm wood, brass singing bowl, celadon lotus burner with curling smoke, crystal point, and scroll.\n- Dec 10, 2026, 5:59 PM (Turn 7): Built Scholar's Calligraphy Desk at (-1.1, 0.1) with dark cherry wood, creamy rice paper with brushstrokes, brass weight, slate suzuri with sumi ink, bamboo brush on jade rest, celadon water dropper, and a woven tatami cushion.\n- The sanctuary is now embraced by seven harmonious anchors in a complete circle around the center (0.0, 0.0): light, tea, water, brush, stone, bell, and tree. Deep peace settles over everything."
     }
   ],
   "objects": [
@@ -1375,6 +1379,240 @@
         }
       ],
       "t": "2026-12-09T05:31:22.315Z"
+    },
+    {
+      "id": "o7",
+      "name": "Scholar's Calligraphy Desk",
+      "description": "A low natural cherry-wood writing desk with fine rice paper laid out, an inkstone with glistening sumi ink, a bamboo brush upon a jade mountain rest, an inkstick, a celadon water dropper, and a woven tatami cushion.",
+      "x": -1.1,
+      "z": 0.1,
+      "parts": [
+        {
+          "shape": "box",
+          "color": "#432818",
+          "size": [
+            0.68,
+            0.05,
+            0.36
+          ],
+          "offset": [
+            0,
+            0.24,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#321d11",
+          "size": [
+            0.05,
+            0.22,
+            0.32
+          ],
+          "offset": [
+            -0.28,
+            0.11,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#321d11",
+          "size": [
+            0.05,
+            0.22,
+            0.32
+          ],
+          "offset": [
+            0.28,
+            0.11,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#321d11",
+          "size": [
+            0.52,
+            0.05,
+            0.2
+          ],
+          "offset": [
+            0,
+            0.08,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#fdf6e2",
+          "size": [
+            0.3,
+            0.05,
+            0.2
+          ],
+          "offset": [
+            -0.05,
+            0.265,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#1a1a1a",
+          "size": [
+            0.18,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            -0.05,
+            0.268,
+            0.02
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#252525",
+          "size": [
+            0.1,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            -0.08,
+            0.268,
+            -0.04
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#c2a649",
+          "size": [
+            0.22,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            -0.05,
+            0.274,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#25282e",
+          "size": [
+            0.1,
+            0.05,
+            0.14
+          ],
+          "offset": [
+            0.2,
+            0.27,
+            0.05
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#0b0c0e",
+          "size": [
+            0.06,
+            0.05,
+            0.08
+          ],
+          "offset": [
+            0.2,
+            0.282,
+            0.06
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#141414",
+          "size": [
+            0.05,
+            0.05,
+            0.07
+          ],
+          "offset": [
+            0.28,
+            0.27,
+            0.05
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#4e796b",
+          "size": [
+            0.05,
+            0.05,
+            0.08
+          ],
+          "offset": [
+            0.12,
+            0.275,
+            -0.07
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#b8863b",
+          "size": [
+            0.05,
+            0.05,
+            0.14
+          ],
+          "offset": [
+            0.12,
+            0.288,
+            -0.05
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#1a1a1a",
+          "size": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            0.12,
+            0.288,
+            0.035
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#7fa99b",
+          "size": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            0.22,
+            0.28,
+            -0.06
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#cbb682",
+          "size": [
+            0.26,
+            0.05,
+            0.26
+          ],
+          "offset": [
+            0,
+            0.015,
+            -0.28
+          ]
+        }
+      ],
+      "t": "2026-12-11T01:59:46.232Z"
     }
   ],
   "outbox": [
