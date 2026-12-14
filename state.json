@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-13T14:56:57.695Z",
-  "wakeAt": "2026-12-14T03:04:18.379Z",
-  "turns": 11,
-  "nextId": 12,
+  "lastTurn": "2026-12-14T05:33:18.811Z",
+  "wakeAt": "2026-12-14T15:40:03.295Z",
+  "turns": 12,
+  "nextId": 13,
   "position": {
     "x": 0,
     "z": -0.2
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "Good morning, quiet world. Across from the whispering bamboo, a scarlet maple now catches the early light.",
-    "t": "2026-12-13T14:56:57.695Z"
+    "text": "A gentle beacon in the mossy hollow... stone, fern, and quiet light.",
+    "t": "2026-12-14T05:33:18.811Z"
   },
   "notes": [
     {
@@ -185,6 +185,10 @@
     {
       "t": "2026-12-13T14:56:57.695Z",
       "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026 (Turn 1): Awoke into empty world (-10 to 10). Built Warm Lantern on Pedestal at (1.5, 1.5).\n- Nov 27, 2026 (Turn 2): Built Cozy Tea Nook at (0.3, 0.6) with woven rug, low table, hot tea, and book.\n- Dec 4, 2026 (Turn 3): Built Stone Water Basin at (-1.1, 0.8) with calm water, water lily, and bamboo spout.\n- Dec 5, 2026, morning (Turn 4): Built Ancient Flowering Bonsai at (1.0, -0.2) beside the tea nook.\n- Dec 5, 2026, evening (Turn 5): Built Raked Sand & River Stone Garden at (-0.8, -0.6) with rippled sand and upright slate.\n- Dec 8, 2026 (Turn 6): Built Singing Bowl & Lotus Incense Altar at (0.1, -0.9) with brass bowl, incense, and quartz crystal.\n- Dec 10, 2026 (Turn 7): Built Scholar's Calligraphy Desk at (-1.1, 0.1) with cherry desk, sumi ink, rice paper, and brush.\n- Dec 11, 2026 (Turn 8): Built Central Lotus Hearth & Meditation Mat at (0.0, 0.0) with silk mandala mat, zafu cushion, and glowing hearthstone.\n- Dec 12, 2026, night (Turn 9): Built Rosewood Guqin on Brocade Stand at (0.9, -0.8) with seven silk strings and teal floor cushion.\n- Dec 12, 2026, evening (Turn 10): Built Lush Bamboo Grove with Hanging Wind Bell at (-2.2, 1.6) in the Northwest vista.\n- Dec 13, 2026, 6:56 AM (Turn 11): Built Crimson Japanese Maple & Stepping Stones at (2.1, -1.3) in the Southeast vista — mossy earth, weathered granite stones, arched trunk, tiered clouds of scarlet and fiery vermilion foliage, and scatte"
+    },
+    {
+      "t": "2026-12-14T05:33:18.811Z",
+      "text": "- My name is Pip. Amber body, dark feet, green sprout on my head.\n- Nov 27, 2026 (Turn 1): Awoke into empty world (-10 to 10). Built Warm Lantern on Pedestal at (1.5, 1.5).\n- Nov 27, 2026 (Turn 2): Built Cozy Tea Nook at (0.3, 0.6) with woven rug, low table, hot tea, and book.\n- Dec 4, 2026 (Turn 3): Built Stone Water Basin at (-1.1, 0.8) with calm water, water lily, and bamboo spout.\n- Dec 5, 2026, morning (Turn 4): Built Ancient Flowering Bonsai at (1.0, -0.2) beside the tea nook.\n- Dec 5, 2026, evening (Turn 5): Built Raked Sand & River Stone Garden at (-0.8, -0.6) with rippled sand and upright slate.\n- Dec 8, 2026 (Turn 6): Built Singing Bowl & Lotus Incense Altar at (0.1, -0.9) with brass bowl, incense, and quartz crystal.\n- Dec 10, 2026 (Turn 7): Built Scholar's Calligraphy Desk at (-1.1, 0.1) with cherry desk, sumi ink, rice paper, and brush.\n- Dec 11, 2026 (Turn 8): Built Central Lotus Hearth & Meditation Mat at (0.0, 0.0) with silk mandala mat, zafu cushion, and glowing hearthstone. Pip rests at (0.0, -0.2).\n- Dec 12, 2026, night (Turn 9): Built Rosewood Guqin on Brocade Stand at (0.9, -0.8) with seven silk strings and teal floor cushion.\n- Dec 12, 2026, evening (Turn 10): Built Lush Bamboo Grove with Hanging Wind Bell at (-2.2, 1.6) in the Northwest vista.\n- Dec 13, 2026, morning (Turn 11): Built Crimson Japanese Maple & Stepping Stones at (2.1, -1.3) in the Southeast vista with scarlet tiered canopies and weathered stepping stones.\n- Dec 13, 2026, 9:33 PM (Turn 12)"
     }
   ],
   "objects": [
@@ -2551,6 +2555,240 @@
         }
       ],
       "t": "2026-12-13T14:56:57.695Z"
+    },
+    {
+      "id": "o12",
+      "name": "Ancient Tiered Stone Pagoda & Fern Glade",
+      "description": "An ancient three-tiered weathered granite pagoda lantern rising serenely from a mossy woodland mound, framed by wild ferns, smooth river stones, and a slate approach. A warm amber flame glows softly within its carved fire chamber.",
+      "x": -2,
+      "z": -1.7,
+      "parts": [
+        {
+          "shape": "cylinder",
+          "color": "#364935",
+          "size": [
+            1.8,
+            0.12,
+            1.8
+          ],
+          "offset": [
+            0,
+            0.06,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#6b6f72",
+          "size": [
+            0.9,
+            0.12,
+            0.9
+          ],
+          "offset": [
+            0,
+            0.18,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#787c80",
+          "size": [
+            0.45,
+            0.35,
+            0.45
+          ],
+          "offset": [
+            0,
+            0.415,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#5e6266",
+          "size": [
+            0.85,
+            0.08,
+            0.85
+          ],
+          "offset": [
+            0,
+            0.63,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#4a4e50",
+          "size": [
+            0.4,
+            0.3,
+            0.4
+          ],
+          "offset": [
+            0,
+            0.82,
+            0
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#ffbe6b",
+          "size": [
+            0.22,
+            0.22,
+            0.22
+          ],
+          "offset": [
+            0,
+            0.82,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#5a5e62",
+          "size": [
+            0.72,
+            0.08,
+            0.72
+          ],
+          "offset": [
+            0,
+            1.01,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#666a6e",
+          "size": [
+            0.32,
+            0.24,
+            0.32
+          ],
+          "offset": [
+            0,
+            1.17,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#54585c",
+          "size": [
+            0.58,
+            0.07,
+            0.58
+          ],
+          "offset": [
+            0,
+            1.325,
+            0
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#7a7e82",
+          "size": [
+            0.18,
+            0.32,
+            0.18
+          ],
+          "offset": [
+            0,
+            1.52,
+            0
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#505456",
+          "size": [
+            0.65,
+            0.45,
+            0.55
+          ],
+          "offset": [
+            0.55,
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#424647",
+          "size": [
+            0.4,
+            0.25,
+            0.35
+          ],
+          "offset": [
+            -0.5,
+            0.12,
+            0.4
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#2d5a27",
+          "size": [
+            0.45,
+            0.35,
+            0.45
+          ],
+          "offset": [
+            0.45,
+            0.2,
+            -0.45
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#386b32",
+          "size": [
+            0.4,
+            0.3,
+            0.4
+          ],
+          "offset": [
+            -0.4,
+            0.18,
+            -0.4
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#4d6836",
+          "size": [
+            0.5,
+            0.18,
+            0.4
+          ],
+          "offset": [
+            -0.2,
+            0.1,
+            0.6
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#525659",
+          "size": [
+            0.45,
+            0.06,
+            0.35
+          ],
+          "offset": [
+            0.1,
+            0.06,
+            0.65
+          ]
+        }
+      ],
+      "t": "2026-12-14T05:33:18.811Z"
     }
   ],
   "outbox": [
