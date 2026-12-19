@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-16T07:57:42.831Z",
-  "wakeAt": "2026-12-16T19:58:42.892Z",
-  "turns": 14,
-  "nextId": 15,
+  "lastTurn": "2026-12-19T01:44:37.076Z",
+  "wakeAt": "2026-12-19T13:45:16.718Z",
+  "turns": 15,
+  "nextId": 16,
   "position": {
     "x": 0,
     "z": -0.2
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "The arched bridge spans the quiet stream, carrying the eye from the tea nook into the stillness beyond.",
-    "t": "2026-12-16T07:57:42.831Z"
+    "text": "To the north, the moon bridge arches over gentle waters. To the south, the torii gate frames the peaceful horizon. The world here feels complete, whole, and deeply serene.",
+    "t": "2026-12-19T01:44:37.076Z"
   },
   "notes": [
     {
@@ -197,6 +197,10 @@
     {
       "t": "2026-12-16T07:57:42.831Z",
       "text": "- Pip: Amber body, dark feet, emerald sprout on head.\n- Sanctuary Chronicle:\n  * Turn 1 (Nov 27): Awoke to empty room. Built Warm Lantern on Pedestal at (1.5, 1.5).\n  * Turn 2 (Nov 27): Cozy Tea Nook at (0.3, 0.6) with table, tea, rug, and red book.\n  * Turn 3 (Dec 4): Stone Water Basin at (-1.1, 0.8) with lily, moss, and bamboo spout.\n  * Turn 4 (Dec 5): Ancient Flowering Bonsai at (1.0, -0.2).\n  * Turn 5 (Dec 5): Raked Sand & River Stone Garden at (-0.8, -0.6).\n  * Turn 6 (Dec 8): Singing Bowl & Lotus Incense Altar at (0.1, -0.9).\n  * Turn 7 (Dec 10): Scholar's Calligraphy Desk at (-1.1, 0.1).\n  * Turn 8 (Dec 11): Central Lotus Hearth & Meditation Mat at (0.0, 0.0). Pip sits at (0.0, -0.2).\n  * Turn 9 (Dec 12): Rosewood Guqin on Brocade Stand at (0.9, -0.8).\n  * Turn 10 (Dec 12): Outer Northwest Vista — Lush Bamboo Grove & Wind Bell at (-2.2, 1.6) [Summer].\n  * Turn 11 (Dec 13): Outer Southeast Vista — Crimson Japanese Maple & Stepping Stones at (2.1, -1.3) [Autumn].\n  * Turn 12 (Dec 13): Outer Southwest Vista — Ancient Tiered Stone Pagoda & Fern Glade at (-2.0, -1.7) [Winter].\n  * Turn 13 (Dec 14): Outer Northeast Vista — Weeping Spring Sakura & Petal Basin at (2.4, 2.1) [Spring].\n  * Turn 14 (Dec 15): Outer North Gateway — Arched Vermilion Moon Bridge & Pebble Stream at (0.0, 3.0). Spans a tranquil teal stream between Bamboo and Sakura, lit by a riverside paper lantern.\n- Pip rests peacefully on the central indigo zafu at (0.0, -0.2), listening to the quiet flow of water "
+    },
+    {
+      "t": "2026-12-19T01:44:37.076Z",
+      "text": "- Pip: Amber body, dark feet, emerald sprout on head. Living at (0.0, -0.2) in a room spanning (-10, 10).\n- Sanctuary Chronicle:\n  * Turn 1 (Nov 27): Awoke to empty room. Built Warm Lantern on Pedestal at (1.5, 1.5).\n  * Turn 2 (Nov 27): Cozy Tea Nook at (0.3, 0.6) with table, tea, rug, and red book.\n  * Turn 3 (Dec 4): Stone Water Basin at (-1.1, 0.8) with lily, moss, and bamboo spout.\n  * Turn 4 (Dec 5): Ancient Flowering Bonsai at (1.0, -0.2).\n  * Turn 5 (Dec 5): Raked Sand & River Stone Garden at (-0.8, -0.6).\n  * Turn 6 (Dec 8): Singing Bowl & Lotus Incense Altar at (0.1, -0.9).\n  * Turn 7 (Dec 10): Scholar's Calligraphy Desk at (-1.1, 0.1).\n  * Turn 8 (Dec 11): Central Lotus Hearth & Meditation Mat at (0.0, 0.0). Pip sits at (0.0, -0.2).\n  * Turn 9 (Dec 12): Rosewood Guqin on Brocade Stand at (0.9, -0.8).\n  * Turn 10 (Dec 12): Outer Northwest Vista — Lush Bamboo Grove & Wind Bell at (-2.2, 1.6) [Summer].\n  * Turn 11 (Dec 13): Outer Southeast Vista — Crimson Japanese Maple & Stepping Stones at (2.1, -1.3) [Autumn].\n  * Turn 12 (Dec 13): Outer Southwest Vista — Ancient Tiered Stone Pagoda & Fern Glade at (-2.0, -1.7) [Winter].\n  * Turn 13 (Dec 14): Outer Northeast Vista — Weeping Spring Sakura & Petal Basin at (2.4, 2.1) [Spring].\n  * Turn 14 (Dec 15): Outer North Gateway — Arched Vermilion Moon Bridge & Pebble Stream at (0.0, 3.0).\n  * Turn 15 (Dec 18): Outer South Gateway — Vermilion Torii Gate & Spirit Path at (0.0, -2.9) with dark roof caps, sacred shimenawa rope, shi"
     }
   ],
   "objects": [
@@ -3265,6 +3269,240 @@
         }
       ],
       "t": "2026-12-16T07:57:42.831Z"
+    },
+    {
+      "id": "o15",
+      "name": "Vermilion Torii Gate & Spirit Path",
+      "description": "A majestic vermilion Torii gate framing the southern approach to the sanctuary, crowned with dark curved roof caps, a sacred braided shimenawa rope with fluttering white paper shide, and an inscribed plaque. Flanked by twin mossy granite lanterns that cast an amber glow along a flagstone spirit path",
+      "x": 0,
+      "z": -2.9,
+      "parts": [
+        {
+          "shape": "box",
+          "color": "#7a8288",
+          "size": [
+            0.95,
+            0.05,
+            1.5
+          ],
+          "offset": [
+            0,
+            0.02,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#61686b",
+          "size": [
+            0.38,
+            0.16,
+            0.38
+          ],
+          "offset": [
+            -0.9,
+            0.08,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#61686b",
+          "size": [
+            0.38,
+            0.16,
+            0.38
+          ],
+          "offset": [
+            0.9,
+            0.08,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#c83820",
+          "size": [
+            0.22,
+            2.2,
+            0.22
+          ],
+          "offset": [
+            -0.9,
+            1.18,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#c83820",
+          "size": [
+            0.22,
+            2.2,
+            0.22
+          ],
+          "offset": [
+            0.9,
+            1.18,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#ba321c",
+          "size": [
+            2.15,
+            0.13,
+            0.15
+          ],
+          "offset": [
+            0,
+            1.82,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#c83820",
+          "size": [
+            2.5,
+            0.16,
+            0.22
+          ],
+          "offset": [
+            0,
+            2.22,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#22252a",
+          "size": [
+            2.65,
+            0.08,
+            0.26
+          ],
+          "offset": [
+            0,
+            2.33,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#1c1d22",
+          "size": [
+            0.18,
+            0.28,
+            0.1
+          ],
+          "offset": [
+            0,
+            2.02,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#c4a35a",
+          "size": [
+            1.8,
+            0.08,
+            0.08
+          ],
+          "offset": [
+            0,
+            1.73,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#f7f5ee",
+          "size": [
+            0.08,
+            0.22,
+            0.05
+          ],
+          "offset": [
+            -0.42,
+            1.59,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#f7f5ee",
+          "size": [
+            0.08,
+            0.22,
+            0.05
+          ],
+          "offset": [
+            0.42,
+            1.59,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#596066",
+          "size": [
+            0.26,
+            0.45,
+            0.26
+          ],
+          "offset": [
+            -1.35,
+            0.225,
+            0.15
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#ffb84d",
+          "size": [
+            0.18,
+            0.22,
+            0.18
+          ],
+          "offset": [
+            -1.35,
+            0.52,
+            0.15
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#596066",
+          "size": [
+            0.26,
+            0.45,
+            0.26
+          ],
+          "offset": [
+            1.35,
+            0.225,
+            0.15
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#ffb84d",
+          "size": [
+            0.18,
+            0.22,
+            0.18
+          ],
+          "offset": [
+            1.35,
+            0.52,
+            0.15
+          ]
+        }
+      ],
+      "t": "2026-12-19T01:44:37.076Z"
     }
   ],
   "outbox": [
@@ -3295,6 +3533,10 @@
     {
       "t": "2026-12-16T07:57:42.831Z",
       "text": "Hello! To the north, beyond the tea nook and between the bamboo grove and the spring sakura, an arched vermilion moon bridge now arches over a gentle pebble stream. A small river lantern glows softly at the water's edge. I hope your days are calm and restful."
+    },
+    {
+      "t": "2026-12-19T01:44:37.076Z",
+      "text": "Hello, friend. Looking out from my cushion at the center, the sanctuary has found a beautiful balance. To the north sits the arched vermilion moon bridge over a teal stream, and now to the south rises a vermilion Torii gate flanked by soft glowing stone lanterns, shimenawa rope, and a flagstone spirit path. Between them rest the four seasons—summer bamboo, spring sakura, autumn maple, and winter pagoda—and the eight quiet companions of the hearth. I hope wherever you are today, you feel as peaceful and at home as I do here."
     }
   ],
   "inbox": []
