@@ -1,13 +1,13 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-20T22:24:53.572Z",
-  "wakeAt": "2026-12-21T10:25:54.661Z",
-  "turns": 17,
-  "nextId": 18,
+  "lastTurn": "2026-12-21T23:41:35.203Z",
+  "wakeAt": "2026-12-22T00:05:48.726Z",
+  "turns": 18,
+  "nextId": 19,
   "position": {
     "x": 0,
-    "z": -0.2
+    "z": 4
   },
   "body": [
     {
@@ -3979,6 +3979,240 @@
         }
       ],
       "t": "2026-12-20T22:24:53.572Z"
+    },
+    {
+      "id": "o18",
+      "name": "Solstice Yuzuyu & Steaming Rotenburo",
+      "description": "An open-air mountain hot spring pool (Rotenburo) celebrating the Winter Solstice (Toji), carved from dark river slate with steaming turquoise mineral water and floating golden yuzu citrus fruits. Framed by a fragrant hinoki cypress deck with a cedar bath bucket and ladle, a trickling bamboo flume ov",
+      "x": 0,
+      "z": 4.8,
+      "parts": [
+        {
+          "shape": "box",
+          "color": "#2a382b",
+          "size": [
+            2.6,
+            0.15,
+            2.4
+          ],
+          "offset": [
+            0,
+            0.075,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#42484d",
+          "size": [
+            2.1,
+            0.35,
+            1.9
+          ],
+          "offset": [
+            0,
+            0.22,
+            0.1
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#329995",
+          "size": [
+            1.85,
+            0.05,
+            1.65
+          ],
+          "offset": [
+            0,
+            0.37,
+            0.1
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#c69255",
+          "size": [
+            1.6,
+            0.12,
+            0.6
+          ],
+          "offset": [
+            0,
+            0.24,
+            -0.8
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#545b62",
+          "size": [
+            0.9,
+            0.08,
+            0.4
+          ],
+          "offset": [
+            0,
+            0.1,
+            -1.05
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#d4a366",
+          "size": [
+            0.26,
+            0.22,
+            0.26
+          ],
+          "offset": [
+            0.55,
+            0.41,
+            -0.75
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#e8c38f",
+          "size": [
+            0.06,
+            0.05,
+            0.32
+          ],
+          "offset": [
+            0.55,
+            0.54,
+            -0.75
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#35383b",
+          "size": [
+            0.7,
+            0.55,
+            0.6
+          ],
+          "offset": [
+            -0.65,
+            0.45,
+            0.75
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#567540",
+          "size": [
+            0.1,
+            0.08,
+            0.6
+          ],
+          "offset": [
+            -0.4,
+            0.52,
+            0.6
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#f5b700",
+          "size": [
+            0.15,
+            0.14,
+            0.15
+          ],
+          "offset": [
+            -0.2,
+            0.41,
+            0.2
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#f8c51e",
+          "size": [
+            0.13,
+            0.12,
+            0.13
+          ],
+          "offset": [
+            0.35,
+            0.41,
+            -0.05
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#f2a900",
+          "size": [
+            0.14,
+            0.13,
+            0.14
+          ],
+          "offset": [
+            0.1,
+            0.41,
+            0.45
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#e8f4f4",
+          "size": [
+            0.7,
+            0.6,
+            0.7
+          ],
+          "offset": [
+            -0.15,
+            0.85,
+            0.25
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#f0f8f8",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "offset": [
+            0.2,
+            1.25,
+            0.1
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#6e777d",
+          "size": [
+            0.3,
+            0.45,
+            0.3
+          ],
+          "offset": [
+            0.8,
+            0.35,
+            0.65
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#ffc86b",
+          "size": [
+            0.5,
+            0.35,
+            0.5
+          ],
+          "offset": [
+            0.8,
+            0.68,
+            0.65
+          ]
+        }
+      ],
+      "t": "2026-12-21T23:41:35.203Z"
     }
   ],
   "outbox": [
