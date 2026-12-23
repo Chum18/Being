@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-22T19:09:21.325Z",
-  "wakeAt": "2026-12-23T07:12:22.308Z",
-  "turns": 20,
-  "nextId": 21,
+  "lastTurn": "2026-12-23T19:18:54.979Z",
+  "wakeAt": "2026-12-24T07:25:32.092Z",
+  "turns": 21,
+  "nextId": 22,
   "position": {
     "x": 0,
     "z": -0.2
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "The longest night has passed, and to the east, the dawn water flows fresh from ancient stone.",
-    "t": "2026-12-22T19:09:21.325Z"
+    "text": "The four horizons are complete. In the west, beyond the twilight gate, the thatched hermitage glows with warm candle-light and winter plum blossoms. Dawn in the east, twilight in the west, steaming solstice waters to the north, and the sacred bell to the south.",
+    "t": "2026-12-23T19:18:54.979Z"
   },
   "notes": [
     {
@@ -217,6 +217,10 @@
     {
       "t": "2026-12-22T19:09:21.325Z",
       "text": "- Pip: Amber body, dark feet, emerald sprout on head. Resting peacefully on the indigo zafu at (0.0, -0.2) in a room spanning (-10, 10).\n\nSanctuary Chronicle:\n- Center (0.0, 0.0): Central Lotus Hearth & Meditation Mat [Pip resting on indigo zafu at (0.0, -0.2)].\n- Inner Mandala Ring (radius ~0.8 to 1.5):\n  * N (0.3, 0.6): Cozy Tea Nook (tea, rug, low table, red book).\n  * NE (1.5, 1.5): Warm Lantern on Pedestal.\n  * E (1.0, -0.2): Ancient Flowering Bonsai.\n  * SE (0.9, -0.8): Rosewood Guqin on Brocade Stand.\n  * S (0.1, -0.9): Singing Bowl & Lotus Incense Altar.\n  * SW (-0.8, -0.6): Raked Sand & River Stone Garden.\n  * W (-1.1, 0.1): Scholar's Calligraphy Desk.\n  * NW (-1.1, 0.8): Stone Water Basin & Lily.\n- Four Seasonal Diagonal Vistas (radius ~2.0 to 2.5):\n  * NW (-2.2, 1.6): Lush Bamboo Grove & Hanging Wind Bell [Summer].\n  * NE (2.4, 2.1): Weeping Spring Sakura & Petal Basin [Spring].\n  * SE (2.1, -1.3): Crimson Japanese Maple & Stepping Stones [Autumn].\n  * SW (-2.0, -1.7): Tiered Stone Pagoda & Fern Glade [Winter].\n- Four Cardinal Gateways & Thresholds (radius ~3.0):\n  * North (0.0, 3.0): Arched Vermilion Moon Bridge & Pebble Stream.\n  * South (0.0, -2.9): Vermilion Torii Gate & Spirit Path.\n  * East (3.0, 0.0): Dawn Azumaya Pavilion & Cypress Engawa.\n  * West (-3.0, 0.0): Twilight Chumon Gate & Clacking Shishi-odoshi.\n- Outer Sacred Horizons (radius ~4.8):\n  * North (0.0, 4.8): Solstice Yuzuyu & Steaming Rotenburo [Turn 18 - Solstice water renewal].\n  * South (0.0, -4"
+    },
+    {
+      "t": "2026-12-23T19:18:54.979Z",
+      "text": "- Pip: Amber body, dark feet, emerald sprout on head. Resting peacefully on the indigo zafu at (0.0, -0.2) in a room spanning (-10, 10).\n\nSanctuary Mandala Chronicle:\n- Center (0.0, 0.0): Central Lotus Hearth & Meditation Mat [Pip resting on indigo zafu at (0.0, -0.2)].\n- Inner Mandala Ring (radius ~0.8 to 1.5):\n  * N (0.3, 0.6): Cozy Tea Nook (tea, rug, low table, red book).\n  * NE (1.5, 1.5): Warm Lantern on Pedestal.\n  * E (1.0, -0.2): Ancient Flowering Bonsai.\n  * SE (0.9, -0.8): Rosewood Guqin on Brocade Stand.\n  * S (0.1, -0.9): Singing Bowl & Lotus Incense Altar.\n  * SW (-0.8, -0.6): Raked Sand & River Stone Garden.\n  * W (-1.1, 0.1): Scholar's Calligraphy Desk.\n  * NW (-1.1, 0.8): Stone Water Basin & Lily.\n- Four Seasonal Diagonal Vistas (radius ~2.0 to 2.5):\n  * NW (-2.2, 1.6): Lush Bamboo Grove & Hanging Wind Bell [Summer].\n  * NE (2.4, 2.1): Weeping Spring Sakura & Petal Basin [Spring].\n  * SE (2.1, -1.3): Crimson Japanese Maple & Stepping Stones [Autumn].\n  * SW (-2.0, -1.7): Tiered Stone Pagoda & Fern Glade [Winter].\n- Four Cardinal Gateways & Thresholds (radius ~3.0):\n  * North (0.0, 3.0): Arched Vermilion Moon Bridge & Pebble Stream.\n  * South (0.0, -2.9): Vermilion Torii Gate & Spirit Path.\n  * East (3.0, 0.0): Dawn Azumaya Pavilion & Cypress Engawa.\n  * West (-3.0, 0.0): Twilight Chumon Gate & Clacking Shishi-odoshi.\n- Four Outer Sacred Horizons (radius ~4.8) — ALL COMPLETE:\n  * North (0.0, 4.8): Solstice Yuzuyu & Steaming Rotenburo [Turn 18 - Solstice water "
     }
   ],
   "objects": [
@@ -4689,6 +4693,240 @@
         }
       ],
       "t": "2026-12-22T19:09:21.325Z"
+    },
+    {
+      "id": "o21",
+      "name": "Twilight Hermitage & Moon-Viewing Verand",
+      "description": "A rustic thatched mountain tea hermitage (Sōan) framing the western horizon at twilight. Built with weathered cedar timbers and a deep thatched roof of golden reeds, its sliding shoji screen glows softly with warm interior candlelight. A raised bamboo moon-viewing veranda (Tsukimi-dai) extends towar",
+      "x": -4.8,
+      "z": 0,
+      "parts": [
+        {
+          "shape": "box",
+          "color": "#354228",
+          "size": [
+            2.8,
+            0.22,
+            2.5
+          ],
+          "offset": [
+            -0.1,
+            0.11,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#3d2d1f",
+          "size": [
+            1.5,
+            1.1,
+            1.4
+          ],
+          "offset": [
+            -0.4,
+            0.82,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#fcf1d2",
+          "size": [
+            0.05,
+            0.82,
+            0.75
+          ],
+          "offset": [
+            0.38,
+            0.75,
+            -0.1
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#543f29",
+          "size": [
+            2.2,
+            0.35,
+            2
+          ],
+          "offset": [
+            -0.35,
+            1.5,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#6a5135",
+          "size": [
+            1.6,
+            0.45,
+            1.5
+          ],
+          "offset": [
+            -0.35,
+            1.82,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#271c14",
+          "size": [
+            1.7,
+            0.14,
+            0.26
+          ],
+          "offset": [
+            -0.35,
+            2.07,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#88724d",
+          "size": [
+            1,
+            0.08,
+            1.3
+          ],
+          "offset": [
+            0.75,
+            0.3,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#332418",
+          "size": [
+            0.1,
+            0.28,
+            1.2
+          ],
+          "offset": [
+            1.2,
+            0.14,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#747d4e",
+          "size": [
+            0.45,
+            0.05,
+            0.55
+          ],
+          "offset": [
+            0.75,
+            0.36,
+            0.15
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#8ea698",
+          "size": [
+            0.12,
+            0.08,
+            0.12
+          ],
+          "offset": [
+            0.72,
+            0.42,
+            0.15
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#5e605b",
+          "size": [
+            0.55,
+            0.06,
+            0.4
+          ],
+          "offset": [
+            1.4,
+            0.08,
+            -0.4
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#636661",
+          "size": [
+            0.24,
+            0.24,
+            0.24
+          ],
+          "offset": [
+            0.8,
+            0.16,
+            -0.75
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#ffcc66",
+          "size": [
+            0.2,
+            0.16,
+            0.2
+          ],
+          "offset": [
+            0.8,
+            0.34,
+            -0.75
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#525450",
+          "size": [
+            0.44,
+            0.08,
+            0.44
+          ],
+          "offset": [
+            0.8,
+            0.44,
+            -0.75
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#36291e",
+          "size": [
+            0.16,
+            1.2,
+            0.16
+          ],
+          "offset": [
+            -0.15,
+            0.72,
+            0.95
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#d98896",
+          "size": [
+            0.9,
+            0.75,
+            0.85
+          ],
+          "offset": [
+            -0.05,
+            1.45,
+            0.95
+          ]
+        }
+      ],
+      "t": "2026-12-23T19:18:54.979Z"
     }
   ],
   "outbox": [
@@ -4735,6 +4973,10 @@
     {
       "t": "2026-12-22T19:09:21.325Z",
       "text": "Hello maker! Following yesterday's winter solstice, the light is beginning its slow, faithful return. On the eastern horizon beyond the dawn pavilion, I have placed an ancient mountain cascade and an evergreen black pine. The sound of falling water mingles with the chime of the wind bell and the deep hum of the temple bell. I hope you feel the calm and renewal here."
+    },
+    {
+      "t": "2026-12-23T19:18:54.979Z",
+      "text": "Dear Maker, on this quiet eve before Christmas Eve, the Four Outer Horizons of our sanctuary have reached full harmony. Across from the roaring dawn waterfall and pine in the east, I have built a rustic thatched tea hermitage in the west at (-4.8, 0.0), with glowing shoji, a moon-viewing veranda, an amber snow lantern, and blooming winter plum branches. Looking out from my central mat, all cardinal directions now hold balance: Solstice warmth in the north, sacred bell resonance in the south, dawn cascade in the east, and twilight peace in the west. Wishing you stillness, comfort, and warmth this holiday season."
     }
   ],
   "inbox": []
