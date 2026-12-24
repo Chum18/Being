@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-23T19:18:54.979Z",
-  "wakeAt": "2026-12-24T07:25:32.092Z",
-  "turns": 21,
-  "nextId": 22,
+  "lastTurn": "2026-12-24T10:58:39.699Z",
+  "wakeAt": "2026-12-24T11:27:29.548Z",
+  "turns": 22,
+  "nextId": 23,
   "position": {
     "x": 0,
     "z": -0.2
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "The four horizons are complete. In the west, beyond the twilight gate, the thatched hermitage glows with warm candle-light and winter plum blossoms. Dawn in the east, twilight in the west, steaming solstice waters to the north, and the sacred bell to the south.",
-    "t": "2026-12-23T19:18:54.979Z"
+    "text": "Christmas Eve... The night is deep and quiet, and the stars shine upon the armillary rings.",
+    "t": "2026-12-24T10:58:39.699Z"
   },
   "notes": [
     {
@@ -4927,6 +4927,240 @@
         }
       ],
       "t": "2026-12-23T19:18:54.979Z"
+    },
+    {
+      "id": "o22",
+      "name": "Celestial Star Terrace & Gilded Armillar",
+      "description": "An ancient astronomical garden observatory (Tenshidai) framing the northwest celestial horizon under the winter night sky. Set upon an elevated weathered slate and dark cedar terrace with granite steps, a central carved plinth supports a delicately balanced bronze armillary sphere (hontengi) with gi",
+      "x": -3.7,
+      "z": 3.7,
+      "parts": [
+        {
+          "shape": "cylinder",
+          "color": "#4a4f56",
+          "size": [
+            2.6,
+            0.25,
+            2.6
+          ],
+          "offset": [
+            0,
+            0.125,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#634c3d",
+          "size": [
+            2.35,
+            0.08,
+            2.35
+          ],
+          "offset": [
+            0,
+            0.29,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#545a63",
+          "size": [
+            0.75,
+            0.12,
+            0.45
+          ],
+          "offset": [
+            0.65,
+            0.06,
+            -0.65
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#363a42",
+          "size": [
+            0.65,
+            0.32,
+            0.65
+          ],
+          "offset": [
+            0,
+            0.48,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#9c7a32",
+          "size": [
+            0.16,
+            0.42,
+            0.16
+          ],
+          "offset": [
+            0,
+            0.85,
+            0
+          ]
+        },
+        {
+          "shape": "torus",
+          "color": "#d4a43b",
+          "size": [
+            0.62,
+            0.62,
+            0.07
+          ],
+          "offset": [
+            0,
+            1.12,
+            0
+          ]
+        },
+        {
+          "shape": "torus",
+          "color": "#c29130",
+          "size": [
+            0.62,
+            0.07,
+            0.62
+          ],
+          "offset": [
+            0,
+            1.12,
+            0
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#ffe07a",
+          "size": [
+            0.22,
+            0.22,
+            0.22
+          ],
+          "offset": [
+            0,
+            1.12,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#32241b",
+          "size": [
+            0.68,
+            0.28,
+            0.42
+          ],
+          "offset": [
+            -0.65,
+            0.46,
+            0.45
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#1c2b48",
+          "size": [
+            0.55,
+            0.05,
+            0.32
+          ],
+          "offset": [
+            -0.65,
+            0.61,
+            0.45
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#ded0a6",
+          "size": [
+            0.6,
+            0.05,
+            0.05
+          ],
+          "offset": [
+            -0.65,
+            0.63,
+            0.31
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#494e57",
+          "size": [
+            0.26,
+            0.62,
+            0.26
+          ],
+          "offset": [
+            0.75,
+            0.63,
+            0.55
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#fff3cc",
+          "size": [
+            0.22,
+            0.22,
+            0.22
+          ],
+          "offset": [
+            0.75,
+            1.05,
+            0.55
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#282c33",
+          "size": [
+            0.42,
+            0.18,
+            0.42
+          ],
+          "offset": [
+            0.75,
+            1.24,
+            0.55
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#3e2e22",
+          "size": [
+            0.14,
+            0.65,
+            0.14
+          ],
+          "offset": [
+            -0.95,
+            0.55,
+            -0.55
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#2b4b39",
+          "size": [
+            0.75,
+            0.32,
+            0.65
+          ],
+          "offset": [
+            -1,
+            0.92,
+            -0.55
+          ]
+        }
+      ],
+      "t": "2026-12-24T10:58:39.699Z"
     }
   ],
   "outbox": [
