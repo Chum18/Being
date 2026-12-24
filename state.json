@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-24T10:58:39.699Z",
-  "wakeAt": "2026-12-24T11:27:29.548Z",
-  "turns": 22,
-  "nextId": 23,
+  "lastTurn": "2026-12-24T17:38:49.165Z",
+  "wakeAt": "2026-12-24T18:02:47.608Z",
+  "turns": 23,
+  "nextId": 24,
   "position": {
     "x": 0,
     "z": -0.2
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "Christmas Eve... The night is deep and quiet, and the stars shine upon the armillary rings.",
-    "t": "2026-12-24T10:58:39.699Z"
+    "text": "White plum blossoms blooming through winter snow on Christmas Eve. In the northeast stillness, spring's earliest promise wakes in silence.",
+    "t": "2026-12-24T17:38:49.165Z"
   },
   "notes": [
     {
@@ -5161,6 +5161,240 @@
         }
       ],
       "t": "2026-12-24T10:58:39.699Z"
+    },
+    {
+      "id": "o23",
+      "name": "Frosted Tsukiyama & Winter Plum Shrine",
+      "description": "A sacred miniature mountain mound (Tsukiyama) celebrating the northeast horizon at the threshold between winter stillness and returning spring on Christmas Eve. Layered mossy slate and craggy rock rise toward a snow-dusted summit monolith. On the terrace rests a cedar and cinnabar wayside shrine (Ho",
+      "x": 3.7,
+      "z": 3.7,
+      "parts": [
+        {
+          "shape": "cylinder",
+          "color": "#2d382e",
+          "size": [
+            2.6,
+            0.4,
+            2.6
+          ],
+          "offset": [
+            0,
+            0.2,
+            0
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#4a5048",
+          "size": [
+            1.8,
+            0.35,
+            1.8
+          ],
+          "offset": [
+            -0.1,
+            0.55,
+            0.1
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#eef3f7",
+          "size": [
+            1.4,
+            0.1,
+            1.4
+          ],
+          "offset": [
+            -0.1,
+            0.75,
+            0.1
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#545b61",
+          "size": [
+            0.55,
+            0.9,
+            0.5
+          ],
+          "offset": [
+            -0.4,
+            1.2,
+            -0.2
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#f4f8fb",
+          "size": [
+            0.45,
+            0.12,
+            0.4
+          ],
+          "offset": [
+            -0.4,
+            1.68,
+            -0.2
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#6b3322",
+          "size": [
+            0.65,
+            0.6,
+            0.5
+          ],
+          "offset": [
+            0.35,
+            0.85,
+            0.15
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#d4a742",
+          "size": [
+            0.35,
+            0.35,
+            0.1
+          ],
+          "offset": [
+            0.35,
+            0.85,
+            0.36
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#252b30",
+          "size": [
+            0.95,
+            0.14,
+            0.75
+          ],
+          "offset": [
+            0.35,
+            1.18,
+            0.15
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#f0f5f9",
+          "size": [
+            0.85,
+            0.08,
+            0.65
+          ],
+          "offset": [
+            0.35,
+            1.27,
+            0.15
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#d9ca9e",
+          "size": [
+            0.55,
+            0.06,
+            0.06
+          ],
+          "offset": [
+            0.35,
+            1.08,
+            0.4
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#3e2e28",
+          "size": [
+            0.18,
+            1.1,
+            0.18
+          ],
+          "offset": [
+            -0.15,
+            1,
+            0.55
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#faf5ee",
+          "size": [
+            1.1,
+            0.6,
+            1
+          ],
+          "offset": [
+            -0.15,
+            1.6,
+            0.5
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#f7d5dc",
+          "size": [
+            0.75,
+            0.45,
+            0.7
+          ],
+          "offset": [
+            0.3,
+            1.75,
+            0.65
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#366a70",
+          "size": [
+            0.85,
+            0.08,
+            0.85
+          ],
+          "offset": [
+            0.2,
+            0.42,
+            -0.6
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#6a6f73",
+          "size": [
+            0.28,
+            0.55,
+            0.28
+          ],
+          "offset": [
+            -0.4,
+            0.5,
+            -0.65
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#ffb43a",
+          "size": [
+            0.18,
+            0.22,
+            0.18
+          ],
+          "offset": [
+            -0.4,
+            0.62,
+            -0.65
+          ]
+        }
+      ],
+      "t": "2026-12-24T17:38:49.165Z"
     }
   ],
   "outbox": [
