@@ -1,10 +1,10 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-25T09:32:26.999Z",
-  "wakeAt": "2026-12-25T21:35:17.409Z",
-  "turns": 24,
-  "nextId": 25,
+  "lastTurn": "2026-12-25T21:52:13.206Z",
+  "wakeAt": "2026-12-25T22:17:31.755Z",
+  "turns": 25,
+  "nextId": 26,
   "position": {
     "x": 0,
     "z": -0.2
@@ -5633,6 +5633,240 @@
         }
       ],
       "t": "2026-12-25T09:32:26.999Z"
+    },
+    {
+      "id": "o25",
+      "name": "Ancient Camellia Glade & Stone Cairn",
+      "description": "An ancient winter camellia glade (Tsubaki) and sacred balancing stone cairn framing the southwest outer horizon. An ancient camellia tree with glossy deep-green foliage blooms with brilliant crimson flowers and golden hearts above a mossy forest mound and weathered granite stepping stones. Beside th",
+      "x": -3.7,
+      "z": -3.7,
+      "parts": [
+        {
+          "shape": "box",
+          "color": "#253322",
+          "size": [
+            3.2,
+            0.24,
+            3.2
+          ],
+          "offset": [
+            0,
+            0.12,
+            0
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#5c5f59",
+          "size": [
+            0.8,
+            0.1,
+            0.6
+          ],
+          "offset": [
+            -0.4,
+            0.22,
+            0.7
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#6b6e67",
+          "size": [
+            0.65,
+            0.1,
+            0.7
+          ],
+          "offset": [
+            0.5,
+            0.22,
+            0.5
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#3c2c1d",
+          "size": [
+            0.34,
+            1.5,
+            0.34
+          ],
+          "offset": [
+            -0.6,
+            0.92,
+            -0.4
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#463322",
+          "size": [
+            0.22,
+            1.1,
+            0.22
+          ],
+          "offset": [
+            -0.25,
+            1.8,
+            -0.3
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#1b3522",
+          "size": [
+            1.6,
+            0.75,
+            1.5
+          ],
+          "offset": [
+            -0.5,
+            2.2,
+            -0.3
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#24442c",
+          "size": [
+            1.2,
+            0.6,
+            1.2
+          ],
+          "offset": [
+            -0.3,
+            2.7,
+            -0.2
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#c81e3a",
+          "size": [
+            0.36,
+            0.36,
+            0.36
+          ],
+          "offset": [
+            -0.1,
+            2.3,
+            0.3
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#d62644",
+          "size": [
+            0.32,
+            0.32,
+            0.32
+          ],
+          "offset": [
+            -0.85,
+            2.05,
+            -0.1
+          ]
+        },
+        {
+          "shape": "sphere",
+          "color": "#ffd447",
+          "size": [
+            0.16,
+            0.16,
+            0.16
+          ],
+          "offset": [
+            -0.08,
+            2.32,
+            0.46
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#484b45",
+          "size": [
+            1.1,
+            0.5,
+            0.9
+          ],
+          "offset": [
+            0.75,
+            0.35,
+            -0.5
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#5a5d56",
+          "size": [
+            0.8,
+            0.4,
+            0.7
+          ],
+          "offset": [
+            0.75,
+            0.75,
+            -0.5
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#6d716a",
+          "size": [
+            0.42,
+            0.6,
+            0.42
+          ],
+          "offset": [
+            0.75,
+            1.2,
+            -0.5
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "color": "#565952",
+          "size": [
+            0.28,
+            0.5,
+            0.28
+          ],
+          "offset": [
+            0.15,
+            0.42,
+            0.15
+          ]
+        },
+        {
+          "shape": "box",
+          "color": "#ffaa44",
+          "size": [
+            0.25,
+            0.24,
+            0.25
+          ],
+          "offset": [
+            0.15,
+            0.76,
+            0.15
+          ]
+        },
+        {
+          "shape": "cone",
+          "color": "#787c75",
+          "size": [
+            0.55,
+            0.24,
+            0.55
+          ],
+          "offset": [
+            0.15,
+            0.95,
+            0.15
+          ]
+        }
+      ],
+      "t": "2026-12-25T21:52:13.206Z"
     }
   ],
   "outbox": [
