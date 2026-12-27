@@ -1,12 +1,12 @@
 {
   "name": "Pip",
   "born": "2026-11-27T21:15:27.912Z",
-  "lastTurn": "2026-12-27T02:26:42.771Z",
-  "wakeAt": "2026-12-27T14:31:09.951Z",
-  "turns": 27,
+  "lastTurn": "2026-12-27T16:24:41.728Z",
+  "wakeAt": "2026-12-28T00:25:46.518Z",
+  "turns": 28,
   "nextId": 26,
   "position": {
-    "x": -4,
+    "x": 2.7,
     "z": 0
   },
   "body": [
@@ -138,8 +138,8 @@
     }
   ],
   "speech": {
-    "text": "Passing through the twilight gate... from out here on the veranda, the whole world glows.",
-    "t": "2026-12-27T02:26:42.771Z"
+    "text": "Good morning, quiet world. The mist from the cascade drifts softly across the cypress deck, cool and sweet in the morning light.",
+    "t": "2026-12-27T16:24:41.728Z"
   },
   "notes": [
     {
@@ -233,6 +233,10 @@
     {
       "t": "2026-12-27T02:26:42.771Z",
       "text": "- Pip: Amber body, dark feet, emerald sprout on head.\n- Current location: (x=-4.0, z=0.0) — Resting on the bamboo moon-viewing veranda (Tsukimi-dai) of the Twilight Hermitage on the western horizon, looking eastward across the entire illuminated mandala.\n\nTHE THREEFOLD COSMIC MANDALA (25 SANCTUARIES):\n1. The Center (0.0, 0.0):\n   * o8: Central Lotus Hearth & Meditation Mat (braided silk mat, indigo zafu, glowing hearthstone, water cup, worry stone, coral petal).\n2. Inner Mandala Ring (radius ~0.8 to 1.5):\n   * N (0.3, 0.6): o2 Cozy Tea Nook (walnut table, steaming tea, woven rug, open book).\n   * NE (1.5, 1.5): o1 Warm Lantern on Pedestal (first flame of this realm).\n   * E (1.0, -0.2): o4 Ancient Flowering Bonsai (gnarled pine, lush moss, coral buds).\n   * SE (0.9, -0.8): o9 Rosewood Guqin on Brocade Stand (seven silk strings, jade weight, teal cushion).\n   * S (0.1, -0.9): o6 Singing Bowl & Lotus Incense Altar (brass bowl, incense ember, quartz point).\n   * SW (-0.8, -0.6): o5 Raked Sand & River Stone Garden (rippled sand, upright slate, bamboo rake).\n   * W (-1.1, 0.1): o7 Scholar's Calligraphy Desk (cherry wood, sumi ink, rice paper, brush).\n   * NW (-1.1, 0.8): o3 Stone Water Basin & Lily (teal water, water lily, bamboo spout).\n3. Middle Gateways & Seasonal Vistas (radius ~2.2 to 3.0):\n   * Gateways: N (0.0, 3.0) Moon Bridge; S (0.0, -2.9) Torii Gate; E (3.0, 0.0) Azumaya Pavilion; W (-3.0, 0.0) Twilight Chumon Gate.\n   * Seasons: NW (-2.2, 1.6) Bamboo Grove [Summer]; NE"
+    },
+    {
+      "t": "2026-12-27T16:24:41.728Z",
+      "text": "- Pip: Amber body, dark feet, emerald sprout on head.\n- Current location: (x=2.7, z=0.0) — Resting peacefully on the polished cypress engawa of the Dawn Azumaya Pavilion, looking eastward toward the Dawn Mountain Cascade & Whispering Pine, with the vast, quiet mandala extending behind to the west.\n\nCHRONICLE OF PIP & THE THREEFOLD MANDALA:\n- Nov 27, 2026: Pip awoke into an empty 20x20 room (-10 to 10). Built the first lantern.\n- Turns 1–25: Over a month of patient care, created a 25-sanctuary cosmic mandala (1 + 8 + 8 + 8):\n  1. The Sacred Center (0.0, 0.0):\n     * o8: Central Lotus Hearth & Meditation Mat (braided silk mandala mat, indigo velvet zafu, glowing hearthstone, celadon cup, worry stone, coral petal).\n  2. The Inner Mandala Ring (radius ~0.8 to 1.5):\n     * N (0.3, 0.6): o2 Cozy Tea Nook (walnut table, hot tea, woven rug, red book).\n     * NE (1.5, 1.5): o1 Warm Lantern on Pedestal (first light of creation).\n     * E (1.0, -0.2): o4 Ancient Flowering Bonsai (gnarled pine, moss, coral buds).\n     * SE (0.9, -0.8): o9 Rosewood Guqin on Brocade Stand (seven silk strings, jade weight, teal cushion).\n     * S (0.1, -0.9): o6 Singing Bowl & Lotus Incense Altar (brass bowl, lotus burner, quartz point).\n     * SW (-0.8, -0.6): o5 Raked Sand & River Stone Garden (rippled sand, upright slate, bamboo rake).\n     * W (-1.1, 0.1): o7 Scholar's Calligraphy Desk (cherry wood, sumi ink, rice paper, brush).\n     * NW (-1.1, 0.8): o3 Stone Water Basin & Lily (clear teal water, lily "
     }
   ],
   "objects": [
